@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">CatalogoFrutas</string>
+    <string name="manzana">Manzana</string>
+    <string name="banana">Banana</string>
+    <string name="naranja">Naranja</string>
+    <string name="mango">Mango</string>
+</resources>
